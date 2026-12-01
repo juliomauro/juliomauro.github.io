@@ -33,7 +33,8 @@
     { "@type": "ListItem", "position": 8, "item": { "@type": "CreativeWork", "name": "MeshCore Brasil", "url": "https://oruam.cloud/projects/#meshcore-brasil", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } },
     { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareSourceCode", "name": "HidePWPush", "url": "https://oruam.cloud/projects/#hidepwpush", "codeRepository": "https://github.com/juliomauro/HidePWPushPassword", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } },
     { "@type": "ListItem", "position": 10, "item": { "@type": "CreativeWork", "name": "Disconecta", "url": "https://oruam.cloud/projects/#disconecta", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } },
-    { "@type": "ListItem", "position": 11, "item": { "@type": "CreativeWork", "name": "Wikimedia", "url": "https://oruam.cloud/projects/#wikimedia", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } }
+    { "@type": "ListItem", "position": 11, "item": { "@type": "CreativeWork", "name": "Wikimedia", "url": "https://oruam.cloud/projects/#wikimedia", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } },
+    { "@type": "ListItem", "position": 12, "item": { "@type": "SoftwareSourceCode", "name": "Zerotrola", "url": "https://oruam.cloud/projects/#zerotrola", "codeRepository": "https://github.com/juliomauro/zerotrola", "author": { "@type": "Person", "name": "Julio Cesar Mauro" } } }
   ]
 }
 </script>
@@ -746,6 +747,58 @@ footer {
 
   <div class="projects">
 
+    <!-- ZEROTROLA CARD -->
+    <div class="project-card" id="zerotrola">
+      <div class="card-inner">
+
+        <div class="card-header">
+          <div class="card-title-wrap">
+            <div class="card-codename">Project #012 · 2026</div>
+            <div class="card-title">ZERO<span>TROLA</span></div>
+          </div>
+          <div class="card-badges">
+            <span class="badge badge-active" data-i18n="badge-active-zerotrola">⟳ Active</span>
+            <span class="badge badge-platform">Cardputer Zero · Linux ARM64</span>
+            <span class="badge badge-lang">C++ · LVGL</span>
+          </div>
+        </div>
+
+        <p class="card-desc" data-i18n="desc-zerotrola">A faithful, battery-friendly <strong>MP3/FLAC music player</strong> for the <strong>M5Stack Cardputer Zero</strong> — the author's first native app for the device. It plays with the <strong>screen fully off</strong> to save battery (any key wakes it) and keeps every album in its <strong>real track order</strong> (natural filename sort, never scrambled by tags).<br><br>Built in <strong>C++ with LVGL</strong> on the Cardputer's Linux ARM64 side: a folder-based library, cover art and tags read from the files, custom playlists and favorites, an Up Next queue, repeat and shuffle, and number-row shortcuts lined up under the physical keys. Packaged as a Debian <code>.deb</code> and submitted to the official Cardputer Zero store.</p>
+
+        <div class="modules-label" data-i18n="modules-zerotrola">Features</div>
+        <div class="modules-grid">
+          <div class="module-item done">Screen-off playback</div>
+          <div class="module-item done">Real album order</div>
+          <div class="module-item done">MP3 / FLAC / WAV</div>
+          <div class="module-item done">Cover art + tags</div>
+          <div class="module-item done">Playlists (.m3u)</div>
+          <div class="module-item done">Favorites</div>
+          <div class="module-item done">Up Next queue</div>
+          <div class="module-item done">Repeat / Shuffle</div>
+          <div class="module-item done">Number-row shortcuts</div>
+        </div>
+
+        <div class="stack-label" data-i18n="stack-zerotrola">Tech Stack</div>
+        <div class="stack-tags">
+          <span class="stack-tag">C++17</span>
+          <span class="stack-tag">LVGL</span>
+          <span class="stack-tag">miniaudio</span>
+          <span class="stack-tag">CMake</span>
+          <span class="stack-tag">CPack (DEB)</span>
+          <span class="stack-tag">Linux ARM64</span>
+        </div>
+
+        <div class="card-footer">
+          <div class="card-meta">MIT · Started Nov 2026</div>
+          <div class="card-links">
+            <a href="https://github.com/juliomauro/zerotrola" target="_blank" class="card-link primary">⌥ GitHub Repo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
     <!-- PWPUSH STACK CARD -->
     <div class="project-card" id="pwpush-stack">
       <div class="card-inner">
@@ -1407,6 +1460,10 @@ const i18n = {
     'modules-nextcloud-stack': 'Features',
     'stack-nextcloud-stack': 'Tech Stack',
     'desc-nextcloud-stack': 'A ready-to-run <strong>Nextcloud</strong> stack — Nextcloud, MariaDB, Redis cache, and cloudflared — in a single Docker Compose file, for anyone who wants their own private cloud without renting one.<br><br>A <strong>Cloudflare Tunnel</strong> exposes it over HTTPS with no port forwarding and no static IP required, with the exact dashboard steps to create the tunnel documented in the README.',
+    'badge-active-zerotrola': '⟳ Active',
+    'modules-zerotrola': 'Features',
+    'stack-zerotrola': 'Tech Stack',
+    'desc-zerotrola': 'A faithful, battery-friendly <strong>MP3/FLAC music player</strong> for the <strong>M5Stack Cardputer Zero</strong> — the author\'s first native app for the device. It plays with the <strong>screen fully off</strong> to save battery (any key wakes it) and keeps every album in its <strong>real track order</strong> (natural filename sort, never scrambled by tags).<br><br>Built in <strong>C++ with LVGL</strong> on the Cardputer\'s Linux ARM64 side: a folder-based library, cover art and tags read from the files, custom playlists and favorites, an Up Next queue, repeat and shuffle, and number-row shortcuts lined up under the physical keys. Packaged as a Debian <code>.deb</code> and submitted to the official Cardputer Zero store.',
     'footer-copy': '&gt; oruam.cloud/projects · 2026_',
   },
   pt: {
@@ -1456,6 +1513,10 @@ const i18n = {
     'modules-nextcloud-stack': 'Funcionalidades',
     'stack-nextcloud-stack': 'Tecnologias',
     'desc-nextcloud-stack': 'Stack <strong>Nextcloud</strong> pronta pra rodar — Nextcloud, MariaDB, cache Redis e cloudflared — num único arquivo Docker Compose, pra quem quer ter sua própria nuvem privada sem alugar uma.<br><br>Um <strong>Cloudflare Tunnel</strong> expõe tudo via HTTPS sem redirecionamento de porta e sem IP fixo, com o passo a passo exato do painel pra criar o túnel documentado no README.',
+    'badge-active-zerotrola': '⟳ Ativo',
+    'modules-zerotrola': 'Funcionalidades',
+    'stack-zerotrola': 'Tecnologias',
+    'desc-zerotrola': 'Um <strong>player de MP3/FLAC</strong> fiel e econômico de bateria para o <strong>M5Stack Cardputer Zero</strong> — o primeiro app nativo do autor para o aparelho. Toca com a <strong>tela totalmente apagada</strong> pra economizar bateria (qualquer tecla acorda) e mantém cada álbum na <strong>ordem real das faixas</strong> (ordenação natural por nome de arquivo, nunca bagunçada por tags).<br><br>Feito em <strong>C++ com LVGL</strong> no lado Linux ARM64 do Cardputer: biblioteca por pastas, capa e tags lidas dos arquivos, playlists e favoritos personalizados, uma fila Up Next, repeat e shuffle, e atalhos na fileira numérica alinhados sob as teclas físicas. Empacotado como <code>.deb</code> Debian e submetido à loja oficial do Cardputer Zero.',
     'footer-copy': '&gt; oruam.cloud/projects · 2026_',
   },
 };
